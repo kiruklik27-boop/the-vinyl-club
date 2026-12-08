@@ -50,28 +50,30 @@ const products = [
 
     // RECORD WISHLIST
 
-    {
-        id: 5,
-        section: "records",
-        name: "Sgt. Pepper’s Lonely Hearts Club Band",
-        category: "THE BEATLES",
-        description: "1967 · Один із найвідоміших альбомів гурту.",
-        price: 2000,
-        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQ-NFmSrkxLhEYozKO3DvnlHdQeJG61pIEb9re1l6Z-w&s"",
-        link: "https://musicmag.com.ua/",
-        status: "wanted"
-    },
-    {
-        id: 22,
-        section: "records",
-        name: "Abbey Road",
-        category: "THE BEATLES",
-        description: "1969 · Один із найвідоміших альбомів The Beatles.",
-        price: 2000,
-        image: "https://vinyla.com/files/products/a3/122/193914/vinilovi-plativki-the-beatles-abbey-road-50th-anniversary-edition_1.800x800.jpg?e65790b04780d2a43fa29d39364c2def",
-        link: "https://musicmag.com.ua/",
-        status: "wanted"
-    },
+  
+{
+    id: 5,
+    section: "records",
+    name: "Sgt. Pepper’s Lonely Hearts Club Band",
+    category: "THE BEATLES",
+    description: "1967 · Один із найвідоміших альбомів гурту.",
+    price: 2000,
+    image: "https://upload.wikimedia.org/wikipedia/en/6/67/Sgt._Pepper%27s_Lonely_Hearts_Club_Band.jpg",
+    link: "https://musicmag.com.ua/",
+    status: "wanted"
+},
+{
+    id: 22,
+    section: "records",
+    name: "Abbey Road",
+    category: "THE BEATLES",
+    description: "1969 · Один із найвідоміших альбомів The Beatles.",
+    price: 2000,
+    image: "https://upload.wikimedia.org/wikipedia/en/4/42/Beatles_-_Abbey_Road.jpg",
+    link: "https://musicmag.com.ua/",
+    status: "wanted"
+},
+
     {
         id: 6,
         section: "records",
