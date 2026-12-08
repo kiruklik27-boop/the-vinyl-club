@@ -57,7 +57,7 @@ const products = [
         category: "THE BEATLES",
         description: "1967 · Один із найвідоміших альбомів гурту.",
         price: 2000,
-        image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Sgt._Pepper%27s_Lonely_Hearts_Club_Band_album_art.jpg/1280px-Sgt._Pepper%27s_Lonely_Hearts_Club_Band_album_art.jpg?utm_source=ru.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+        image: "https://vinyla.com/files/products/a3/122/193914/vinilovi-plativki-the-beatles-abbey-road-50th-anniversary-edition_1.800x800.jpg?e65790b04780d2a43fa29d39364c2def",
         link: "https://musicmag.com.ua/",
         status: "wanted"
     },
