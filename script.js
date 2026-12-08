@@ -58,7 +58,7 @@ const products = [
     category: "THE BEATLES",
     description: "1967 · Один із найвідоміших альбомів гурту.",
     price: 2000,
-    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Sgt._Pepper%27s_Lonely_Hearts_Club_Band_album_art.jpg/1280px-Sgt._Pepper%27s_Lonely_Hearts_Club_Band_album_art.jpg?utm_source=ru.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+    image: "https://upload.wikimedia.org/wikipedia/uk/6/67/Pepper%27s.jpg?utm_source=uk.wikipedia.org&utm_campaign=index&utm_content=original",
     link: "https://musicmag.com.ua/",
     status: "wanted"
 },
@@ -69,7 +69,7 @@ const products = [
     category: "THE BEATLES",
     description: "1969 · Один із найвідоміших альбомів The Beatles.",
     price: 2000,
-    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/The_Beatles_Abbey_Road_album_cover.jpg/1280px-The_Beatles_Abbey_Road_album_cover.jpg?utm_source=ru.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+    image: "https://upload.wikimedia.org/wikipedia/commons/a/a4/The_Beatles_Abbey_Road_album_cover.jpg?utm_source=ru.wikipedia.org&utm_campaign=index&utm_content=original",
     link: "https://musicmag.com.ua/",
     status: "wanted"
 },
