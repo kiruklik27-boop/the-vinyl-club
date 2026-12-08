@@ -89,7 +89,7 @@ const products = [
         status: "wanted"
     },
     {
-        id: 6,
+        id: 65,
         section: "records",
         name: " A Night At The Opera",
         category: "Queen",
@@ -158,7 +158,7 @@ const products = [
     status: "wanted"
 },
 {
-    id: 20,
+    id: 207,
     name: "The Normal Album",
     category: "Will Wood",
     section: "records",
@@ -269,7 +269,7 @@ const products = [
     // GIFT WISHLIST
 
         {
-        id: 5,
+        id: 51,
         section: "records",
         name: "Sgt. Pepper’s Lonely Hearts Club Band",
         category: "THE BEATLES",
@@ -280,7 +280,7 @@ const products = [
         status: "wanted"
     },
     {
-        id: 22,
+        id: 221,
         section: "records",
         name: "Abbey Road",
         category: "THE BEATLES",
@@ -292,7 +292,7 @@ const products = [
     },
 
     {
-        id: 6,
+        id: 61,
         section: "records",
         name: " Greatest Hits",
         category: "Queen",
@@ -303,7 +303,7 @@ const products = [
         status: "wanted"
     },
     {
-        id: 6,
+        id: 62,
         section: "records",
         name: " A Night At The Opera",
         category: "Queen",
@@ -315,7 +315,7 @@ const products = [
     },
 
     {
-        id: 7,
+        id: 73,
         section: "records",
         name: "The Dark Side of the Moon",
         category: "PINK FLOYD",
@@ -327,7 +327,7 @@ const products = [
     },
 
     {
-        id: 8,
+        id: 82,
         section: "records",
         name: "rumours ",
         category: "fleetwood mac",
@@ -339,7 +339,7 @@ const products = [
     },
 
     {
-    id: 15,
+    id: 152,
     name: "A Matter of Time",
     category: "Laufey",
     section: "records",
@@ -350,7 +350,7 @@ const products = [
     status: "wanted"
 },
 {
-    id: 19,
+    id: 192,
     name: "OK Computer",
     category: "Radiohead",
     section: "records",
@@ -361,7 +361,7 @@ const products = [
     status: "wanted"
 },
 {
-    id: 20,
+    id: 202,
     name: "Californication",
     category: "Red Hot Chili Peppers",
     section: "records",
@@ -372,7 +372,7 @@ const products = [
     status: "wanted"
 },
 {
-    id: 20,
+    id: 202,
     name: "The Normal Album",
     category: "Will Wood",
     section: "records",
@@ -383,7 +383,7 @@ const products = [
     status: "wanted"
 },
 {
-    id: 16,
+    id: 162,
     name: "Sweet Boy",
     category: "Malcolm Todd",
     section: "records",
@@ -394,7 +394,7 @@ const products = [
     status: "wanted"
 },
 {
-    id: 17,
+    id: 172,
     name: "Weezer (Blue Album)",
     category: "Weezer",
     section: "records",
@@ -405,7 +405,7 @@ const products = [
     status: "wanted"
 },
 {
-    id: 18,
+    id: 182,
     name: "Pinkerton",
     category: "Weezer",
     section: "records",
@@ -418,7 +418,7 @@ const products = [
 
 
 {
-    id: 21,
+    id: 213,
     name: "The Visitors",
     category: "ABBA",
     section: "records",
