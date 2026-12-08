@@ -57,7 +57,7 @@ const products = [
         category: "THE BEATLES",
         description: "1967 · Один із найвідоміших альбомів гурту.",
         price: 2000,
-        image: "https://vinyla.com/files/products/a3/122/193914/vinilovi-plativki-the-beatles-abbey-road-50th-anniversary-edition_1.800x800.jpg?e65790b04780d2a43fa29d39364c2def",
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQ-NFmSrkxLhEYozKO3DvnlHdQeJG61pIEb9re1l6Z-w&s"",
         link: "https://musicmag.com.ua/",
         status: "wanted"
     },
@@ -68,7 +68,7 @@ const products = [
         category: "THE BEATLES",
         description: "1969 · Один із найвідоміших альбомів The Beatles.",
         price: 2000,
-        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQ-NFmSrkxLhEYozKO3DvnlHdQeJG61pIEb9re1l6Z-w&s",
+        image: "https://vinyla.com/files/products/a3/122/193914/vinilovi-plativki-the-beatles-abbey-road-50th-anniversary-edition_1.800x800.jpg?e65790b04780d2a43fa29d39364c2def",
         link: "https://musicmag.com.ua/",
         status: "wanted"
     },
