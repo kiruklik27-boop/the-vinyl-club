@@ -268,7 +268,167 @@ const products = [
 
     // GIFT WISHLIST
 
-    
+        {
+        id: 5,
+        section: "records",
+        name: "Sgt. Pepper’s Lonely Hearts Club Band",
+        category: "THE BEATLES",
+        description: "1969 · Один із найвідоміших альбомів гурту.",
+        price: 2000,
+        image: "https://vinyla.com/files/products/a3/122/193914/vinilovi-plativki-the-beatles-abbey-road-50th-anniversary-edition_1.800x800.jpg?e65790b04780d2a43fa29d39364c2def",
+        link: "https://musicmag.com.ua/?utm_source=google&utm_medium=cpc&utm_campaign=%D0%95%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D1%96%D0%BA%D0%B0_3000-100000|PFC_ADW&gad_source=1&gad_campaignid=23742387497&gbraid=0AAAAADsjlGLmhyJGQqUX7krVh2BAlm9Lz&gclid=Cj0KCQiAz9nYBhDbARIsAHKZyot5Ajp5-chRbCSQzIUb6GljyQCzQfRiOfS8Fyyiczv58MUjCnzxYDAaAirSEALw_wcB",
+        status: "wanted"
+    },
+    {
+        id: 22,
+        section: "records",
+        name: "Abbey Road",
+        category: "THE BEATLES",
+        description: "1967 · Культовый психоделический рок с необычным звучанием и экспериментами со студийной записью..",
+        price: 2000,
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQ-NFmSrkxLhEYozKO3DvnlHdQeJG61pIEb9re1l6Z-w&s",
+        link: "https://musicmag.com.ua/?utm_source=google&utm_medium=cpc&utm_campaign=%D0%95%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D1%96%D0%BA%D0%B0_3000-100000|PFC_ADW&gad_source=1&gad_campaignid=23742387497&gbraid=0AAAAADsjlGLmhyJGQqUX7krVh2BAlm9Lz&gclid=Cj0KCQiAz9nYBhDbARIsAHKZyot5Ajp5-chRbCSQzIUb6GljyQCzQfRiOfS8Fyyiczv58MUjCnzxYDAaAirSEALw_wcB",
+        status: "wanted"
+    },
+
+    {
+        id: 6,
+        section: "records",
+        name: " Greatest Hits",
+        category: "Queen",
+        description: "1981 · Сборник главных хитов группы",
+        price: 1900,
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIxc6eCnF7e140m4dG7xABMiIb1Er_UZAqdAbVStX0pvIygwPN7cjsdFc&s=10",
+        link: "#",
+        status: "wanted"
+    },
+    {
+        id: 6,
+        section: "records",
+        name: " A Night At The Opera",
+        category: "Queen",
+        description: "1975 · Легендарний альбом Queen із поєднанням року, оперного звучання",
+        price: 1900,
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSH6qm0N2I3_vz8npS-hyko19l5A23482I94fgbV-UQvw&s=10",
+        link: "#",
+        status: "wanted"
+    },
+
+    {
+        id: 7,
+        section: "records",
+        name: "The Dark Side of the Moon",
+        category: "PINK FLOYD",
+        description: "1973 · Легендарний альбом Pink Floyd.",
+        price: 2100,
+        image: "https://upload.wikimedia.org/wikipedia/uk/d/d3/Dark_Side_Pink_Floyd.jpg?utm_source=uk.wikipedia.org&utm_campaign=index&utm_content=original",
+        link: "#",
+        status: "wanted"
+    },
+
+    {
+        id: 8,
+        section: "records",
+        name: "rumours ",
+        category: "fleetwood mac",
+        description: "1977 · «Dreams», «Go Your Own Way» та «The Chain».",
+        price: 1700,
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrm3GVTx9ABKX0oa633DGNlVFjkfmiM3j-mhp_tX057w&s=10",
+        link: "#",
+        status: "wanted"
+    },
+
+    {
+    id: 15,
+    name: "A Matter of Time",
+    category: "Laufey",
+    section: "records",
+    price: 1800,
+    image: "https://upload.wikimedia.org/wikipedia/ru/2/2b/Laufey_-_A_Matter_of_Time.png?utm_source=ru.wikipedia.org&utm_campaign=index&utm_content=original",
+    description: "2025 · фирменное звучание Laufey.",
+    link: "#",
+    status: "wanted"
+},
+{
+    id: 19,
+    name: "OK Computer",
+    category: "Radiohead",
+    section: "records",
+    price: 1800,
+    image: "https://upload.wikimedia.org/wikipedia/ru/9/93/RadioheadOkComputer.jpg?utm_source=ru.wikipedia.org&utm_campaign=index&utm_content=original",
+    description: "1997 · Альтернативний рок з атмосферним звучанням.",
+    link: "#",
+    status: "wanted"
+},
+{
+    id: 20,
+    name: "Californication",
+    category: "Red Hot Chili Peppers",
+    section: "records",
+    price: 1800,
+    image: "https://oberty.com.ua/cdn/shop/files/Red-Hot-Chili-Peppers-Californication-Vinyl.jpg?v=1786807349&width=3840",
+    description: "1999 · Один із найуспішніших альбомів гурту з хітами «Californication», «Otherside» та «Scar Tissue»..",
+    link: "#",
+    status: "wanted"
+},
+{
+    id: 20,
+    name: "The Normal Album",
+    category: "Will Wood",
+    section: "records",
+    price: 1800,
+    image: "https://images.genius.com/3ed208bb7d04c6b72ecbab30181e52dc.1000x1000x1.png",
+    description: "2020 · Экспериментальный рок с джазовыми элементами, необычными аранжировками и ироничными текстами..",
+    link: "#",
+    status: "wanted"
+},
+{
+    id: 16,
+    name: "Sweet Boy",
+    category: "Malcolm Todd",
+    section: "records",
+    price: 1800,
+    image: "https://cdn-images.dzcdn.net/images/cover/bee99e8730b8fb1ad941bbe2607a5a99/0x1900-000000-80-0-0.jpg",
+    description: "2024 · Инди-поп с элементами R&B и lo-fi.",
+    link: "#",
+    status: "wanted"
+},
+{
+    id: 17,
+    name: "Weezer (Blue Album)",
+    category: "Weezer",
+    section: "records",
+    price: 1800,
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLrjRaNaq612SY7fjLcPgrozXthg8oxRkasEcoMa1-9A&s=10",
+    description: "1994 · g.",
+    link: "#",
+    status: "wanted"
+},
+{
+    id: 18,
+    name: "Pinkerton",
+    category: "Weezer",
+    section: "records",
+    price: 1800,
+    image: "https://upload.wikimedia.org/wikipedia/ru/0/09/WeezerPinkerton.jpg?utm_source=ru.wikipedia.org&utm_campaign=index&utm_content=original",
+    description: "1996 · g.",
+    link: "#",
+    status: "wanted"
+},
+
+
+{
+    id: 21,
+    name: "The Visitors",
+    category: "ABBA",
+    section: "records",
+    price: 1800,
+    image: "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e0/9b/13/e09b134a-0de4-f95d-d751-cf10cea4f343/12UMGIM11986.rgb.jpg/592x592bb.webp",
+    description: "1981 · g.",
+    link: "#",
+    status: "wanted"
+},
+
 
 ];
 
