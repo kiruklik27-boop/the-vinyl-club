@@ -1,8 +1,53 @@
 
+import { initializeApp } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-app.js";
+import {
+    getDatabase,
+    ref,
+    onValue,
+    runTransaction,
+    remove
+} from "https://www.gstatic.com/firebasejs/13.4.0/firebase-database.js";
+import {
+    getAuth,
+    signInAnonymously
+} from "https://www.gstatic.com/firebasejs/13.4.0/firebase-auth.js";
+
+const firebaseConfig = {
+    apiKey: "AIzaSyAbDqHWV6n70NIw299vOMNZawMH5SxDBWU",
+    authDomain: "the-vinyl-club.firebaseapp.com",
+    databaseURL: "https://the-vinyl-club-default-rtdb.europe-west1.firebasedatabase.app",
+    projectId: "the-vinyl-club",
+    storageBucket: "the-vinyl-club.firebasestorage.app",
+    messagingSenderId: "288192044792",
+    appId: "1:288192044792:web:191bcdb8ace5ced2bee50d"
+};
+
+const app = initializeApp(firebaseConfig);
+const db = getDatabase(app);
+const auth = getAuth(app);
+
+let currentUser = null;
+let reservedRecords = {};
+
+const authReady = signInAnonymously(auth)
+    .then(result => {
+        currentUser = result.user;
+        console.log("Anonymous authentication ready!");
+
+        onValue(ref(db, "reservations"), snapshot => {
+            reservedRecords = snapshot.val() || {};
+            renderGiftWishlist();
+        });
+
+        return currentUser;
+    })
+    .catch(error => {
+        console.error("Authentication error:", error);
+        alert("Could not connect to reservations. Please refresh the page.");
+        throw error;
+    });
+
 const products = [
-
-    // MY SETUP
-
     {
         id: 1,
         section: "setup",
@@ -48,32 +93,28 @@ const products = [
         status: "wanted"
     },
 
-    // RECORD WISHLIST
-
-  
-{
-    id: 5,
-    section: "records",
-    name: "Sgt. Pepper’s Lonely Hearts Club Band",
-    category: "THE BEATLES",
-    description: "1967 · Один із найвідоміших альбомів гурту.",
-    price: 2000,
-    image: "https://upload.wikimedia.org/wikipedia/uk/6/67/Pepper%27s.jpg?utm_source=uk.wikipedia.org&utm_campaign=index&utm_content=original",
-    link: "https://musicmag.com.ua/",
-    status: "wanted"
-},
-{
-    id: 22,
-    section: "records",
-    name: "Abbey Road",
-    category: "THE BEATLES",
-    description: "1969 · Один із найвідоміших альбомів The Beatles.",
-    price: 2000,
-    image: "https://upload.wikimedia.org/wikipedia/commons/a/a4/The_Beatles_Abbey_Road_album_cover.jpg?utm_source=ru.wikipedia.org&utm_campaign=index&utm_content=original",
-    link: "https://musicmag.com.ua/",
-    status: "wanted"
-},
-
+    {
+        id: 5,
+        section: "records",
+        name: "Sgt. Pepper’s Lonely Hearts Club Band",
+        category: "THE BEATLES",
+        description: "1967 · Один із найвідоміших альбомів гурту.",
+        price: 2000,
+        image: "https://upload.wikimedia.org/wikipedia/uk/6/67/Pepper%27s.jpg?utm_source=uk.wikipedia.org&utm_campaign=index&utm_content=original",
+        link: "https://musicmag.com.ua/",
+        status: "wanted"
+    },
+    {
+        id: 22,
+        section: "records",
+        name: "Abbey Road",
+        category: "THE BEATLES",
+        description: "1969 · Один із найвідоміших альбомів The Beatles.",
+        price: 2000,
+        image: "https://upload.wikimedia.org/wikipedia/commons/a/a4/The_Beatles_Abbey_Road_album_cover.jpg?utm_source=ru.wikipedia.org&utm_campaign=index&utm_content=original",
+        link: "https://musicmag.com.ua/",
+        status: "wanted"
+    },
     {
         id: 6,
         section: "records",
@@ -120,94 +161,92 @@ const products = [
     },
     {
         id: 15,
+        section: "records",
         name: "A Matter of Time",
         category: "Laufey",
-        section: "records",
+        description: "2025 · Фірмове звучання Laufey.",
         price: 1800,
         image: "https://upload.wikimedia.org/wikipedia/ru/2/2b/Laufey_-_A_Matter_of_Time.png?utm_source=ru.wikipedia.org&utm_campaign=index&utm_content=original",
-        description: "2025 · Фірмове звучання Laufey.",
         link: "#",
         status: "wanted"
     },
     {
         id: 19,
+        section: "records",
         name: "OK Computer",
         category: "Radiohead",
-        section: "records",
+        description: "1997 · Альтернативний рок з атмосферним звучанням.",
         price: 1800,
         image: "https://upload.wikimedia.org/wikipedia/ru/9/93/RadioheadOkComputer.jpg?utm_source=ru.wikipedia.org&utm_campaign=index&utm_content=original",
-        description: "1997 · Альтернативний рок з атмосферним звучанням.",
         link: "#",
         status: "wanted"
     },
     {
         id: 20,
+        section: "records",
         name: "Californication",
         category: "Red Hot Chili Peppers",
-        section: "records",
+        description: "1999 · Один із найуспішніших альбомів гурту з хітами «Californication», «Otherside» та «Scar Tissue».",
         price: 1800,
         image: "https://oberty.com.ua/cdn/shop/files/Red-Hot-Chili-Peppers-Californication-Vinyl.jpg?v=1786807349&width=3840",
-        description: "1999 · Один із найуспішніших альбомів гурту з хітами «Californication», «Otherside» та «Scar Tissue».",
         link: "#",
         status: "wanted"
     },
     {
         id: 207,
+        section: "records",
         name: "The Normal Album",
         category: "Will Wood",
-        section: "records",
+        description: "2020 · Експериментальний рок з джазовими елементами, незвичними аранжуваннями та іронічними текстами.",
         price: 1800,
         image: "https://images.genius.com/3ed208bb7d04c6b72ecbab30181e52dc.1000x1000x1.png",
-        description: "2020 · Експериментальний рок з джазовими елементами, незвичними аранжуваннями та іронічними текстами.",
         link: "#",
         status: "wanted"
     },
     {
         id: 16,
+        section: "records",
         name: "Sweet Boy",
         category: "Malcolm Todd",
-        section: "records",
+        description: "2024 · Інді-поп з елементами R&B і lo-fi.",
         price: 1800,
         image: "https://cdn-images.dzcdn.net/images/cover/bee99e8730b8fb1ad941bbe2607a5a99/0x1900-000000-80-0-0.jpg",
-        description: "2024 · Інді-поп з елементами R&B і lo-fi.",
         link: "#",
         status: "wanted"
     },
     {
         id: 17,
+        section: "records",
         name: "Weezer (Blue Album)",
         category: "Weezer",
-        section: "records",
+        description: "1994 · Дебютний альбом гурту Weezer.",
         price: 1800,
         image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLrjRaNaq612SY7fjLcPgrozXthg8oxRkasEcoMa1-9A&s=10",
-        description: "1994 · Дебютний альбом гурту Weezer.",
         link: "#",
         status: "wanted"
     },
     {
         id: 18,
+        section: "records",
         name: "Pinkerton",
         category: "Weezer",
-        section: "records",
+        description: "1996 · Другий студійний альбом гурту Weezer.",
         price: 1800,
         image: "https://upload.wikimedia.org/wikipedia/ru/0/09/WeezerPinkerton.jpg?utm_source=ru.wikipedia.org&utm_campaign=index&utm_content=original",
-        description: "1996 · Другий студійний альбом гурту Weezer.",
         link: "#",
         status: "wanted"
     },
     {
         id: 21,
+        section: "records",
         name: "The Visitors",
         category: "ABBA",
-        section: "records",
+        description: "1981 · Восьмий студійний альбом гурту ABBA.",
         price: 1800,
         image: "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e0/9b/13/e09b134a-0de4-f95d-d751-cf10cea4f343/12UMGIM11986.rgb.jpg/592x592bb.webp",
-        description: "1981 · Восьмий студійний альбом гурту ABBA.",
         link: "#",
         status: "wanted"
     },
-
-    // ACCESSORIES
 
     {
         id: 9,
@@ -279,22 +318,6 @@ function saveStatuses() {
 }
 
 
-// SAVE AND LOAD RESERVATIONS
-
-const savedReservations = JSON.parse(
-    localStorage.getItem("vinylReservations") || "[]"
-);
-
-const reservedRecords = new Set(savedReservations);
-
-function saveReservations() {
-    localStorage.setItem(
-        "vinylReservations",
-        JSON.stringify([...reservedRecords])
-    );
-}
-
-
 // PRICE FORMAT
 
 function formatPrice(price) {
@@ -314,12 +337,9 @@ function getStatusLabel(status) {
 // CREATE PRODUCT CARDS
 
 function createCard(product, recordMode = false, giftMode = false) {
-
     const card = document.createElement("article");
 
-    card.className = recordMode
-        ? "record-card"
-        : "product-card";
+    card.className = recordMode ? "record-card" : "product-card";
 
     let actionText = "";
     let action = "status";
@@ -328,12 +348,18 @@ function createCard(product, recordMode = false, giftMode = false) {
     if (giftMode) {
         action = "reserve";
 
-        actionText = product.status === "reserved"
-            ? "RESERVED ✓"
-            : "RESERVE THIS GIFT";
+        const reservation = reservedRecords[product.id];
+        const isMine = reservation && currentUser &&
+            reservation.uid === currentUser.uid;
 
-        disabled = product.status === "reserved";
-
+        if (isMine) {
+            actionText = "CANCEL RESERVATION";
+        } else if (reservation) {
+            actionText = "RESERVED ✓";
+            disabled = true;
+        } else {
+            actionText = "RESERVE THIS GIFT";
+        }
     } else {
         actionText = product.status === "purchased"
             ? "MARK AS WANTED"
@@ -348,6 +374,10 @@ function createCard(product, recordMode = false, giftMode = false) {
         ? `<a class="card-button secondary" href="${product.link}" target="_blank" rel="noopener noreferrer">WHERE TO BUY ↗</a>`
         : "";
 
+    const visibleStatus = giftMode && reservedRecords[product.id]
+        ? "reserved"
+        : product.status;
+
     card.innerHTML = `
         <div class="product-image">
             <img
@@ -356,8 +386,8 @@ function createCard(product, recordMode = false, giftMode = false) {
                 loading="lazy"
                 onerror="this.style.display='none'"
             >
-            <span class="item-tag ${product.status}">
-                ${getStatusLabel(product.status)}
+            <span class="item-tag ${visibleStatus}">
+                ${getStatusLabel(visibleStatus)}
             </span>
         </div>
 
@@ -396,7 +426,6 @@ function createCard(product, recordMode = false, giftMode = false) {
 // DISPLAY PRODUCTS
 
 function renderSection(section, containerId, recordMode = false) {
-
     const container = document.getElementById(containerId);
 
     if (!container) return;
@@ -425,7 +454,6 @@ function renderSection(section, containerId, recordMode = false) {
 // DISPLAY GIFT WISHLIST
 
 function renderGiftWishlist() {
-
     const container = document.getElementById("gift-grid");
 
     if (!container) return;
@@ -447,11 +475,10 @@ function renderGiftWishlist() {
     }
 
     wantedRecords.forEach(record => {
-
         const giftProduct = {
             ...record,
             section: "gifts",
-            status: reservedRecords.has(record.id)
+            status: reservedRecords[record.id]
                 ? "reserved"
                 : "wanted"
         };
@@ -475,10 +502,9 @@ function renderAll() {
 renderAll();
 
 
-// CHANGE PRODUCT STATUS AND RESERVE GIFTS
+// RESERVE OR CANCEL A GIFT
 
-document.addEventListener("click", function(event) {
-
+document.addEventListener("click", async function(event) {
     const button = event.target.closest("[data-action]");
 
     if (!button) return;
@@ -491,24 +517,58 @@ document.addEventListener("click", function(event) {
     if (!product) return;
 
 
-    // RESERVE A RECORD IN GIFT WISHLIST
-
     if (action === "reserve") {
+        try {
+            await authReady;
 
-        if (reservedRecords.has(id)) {
-            return;
+            const reservationRef = ref(db, `reservations/${id}`);
+            const existingReservation = reservedRecords[id];
+
+            if (existingReservation) {
+                if (existingReservation.uid !== currentUser.uid) {
+                    alert("This record has already been reserved.");
+                    return;
+                }
+
+                const confirmCancel = confirm(
+                    "Do you want to cancel your reservation?"
+                );
+
+                if (!confirmCancel) return;
+
+                await remove(reservationRef);
+                return;
+            }
+
+            const confirmReservation = confirm(
+                "Do you want to reserve this gift?"
+            );
+
+            if (!confirmReservation) return;
+
+            const result = await runTransaction(
+                reservationRef,
+                currentData => {
+                    if (currentData !== null) {
+                        return;
+                    }
+
+                    return {
+                        uid: currentUser.uid,
+                        reservedAt: Date.now()
+                    };
+                },
+                { applyLocally: false }
+            );
+
+            if (!result.committed) {
+                alert("Sorry, someone has already reserved this record.");
+            }
+
+        } catch (error) {
+            console.error("Reservation error:", error);
+            alert("Something went wrong. Please try again.");
         }
-
-        const confirmReservation = confirm(
-            "Do you want to reserve this gift?"
-        );
-
-        if (!confirmReservation) return;
-
-        reservedRecords.add(id);
-
-        saveReservations();
-        renderGiftWishlist();
 
         return;
     }
@@ -517,7 +577,6 @@ document.addEventListener("click", function(event) {
     // CHANGE WANTED / PURCHASED STATUS
 
     if (action === "status") {
-
         product.status = product.status === "purchased"
             ? "wanted"
             : "purchased";
@@ -538,7 +597,6 @@ const searchInput = document.getElementById("record-search");
 const filterSelect = document.getElementById("record-filter");
 
 function filterRecords() {
-
     if (!searchInput || !filterSelect) return;
 
     const search = searchInput.value.toLowerCase().trim();
@@ -549,7 +607,6 @@ function filterRecords() {
     if (!container) return;
 
     const filtered = products.filter(product => {
-
         if (product.section !== "records") return false;
 
         const matchesSearch =
@@ -585,6 +642,5 @@ if (searchInput) {
 if (filterSelect) {
     filterSelect.addEventListener("change", filterRecords);
 }
-
 
 console.log("THE VINYL CLUB is ready! ♡");
