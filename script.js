@@ -221,9 +221,9 @@ const products = [
         name: "Weezer (Blue Album)",
         category: "Weezer",
         description: "1994 · Дебютний альбом гурту Weezer.",
-        price: 1800,
+        price: 2100,
         image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLrjRaNaq612SY7fjLcPgrozXthg8oxRkasEcoMa1-9A&s=10",
-        link: "#",
+        link: "https://playvinyl.com.ua/products/weezer-weezer-blue-album-lp?_pos=4&_sid=d4ee710fd&_ss=r",
         status: "wanted"
     },
     {
@@ -232,9 +232,9 @@ const products = [
         name: "Pinkerton",
         category: "Weezer",
         description: "1996 · Другий студійний альбом гурту Weezer.",
-        price: 2100,
+        price: 1300,
         image: "https://upload.wikimedia.org/wikipedia/ru/0/09/WeezerPinkerton.jpg?utm_source=ru.wikipedia.org&utm_campaign=index&utm_content=original",
-        link: "https://playvinyl.com.ua/products/weezer-weezer-blue-album-lp?_pos=4&_sid=d4ee710fd&_ss=r",
+        link: "https://www.muziker.ua/weezer-pinkerton-reissue-lp?gad_source=1&gad_campaignid=22791103599&gbraid=0AAAABAdrI2_K3pk7oaNrCancvhsEBdWIa&gclid=CjwKCAiAleTYBhA6EiwA9YSDKTECHCPZZmIdrnfbM3u_5MpdT6K9NTiRk7N22ckt0m2dQ84hWoJV0BoCqjQQAvD_BwE",
         status: "wanted"
     },
     {
