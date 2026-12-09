@@ -54,7 +54,7 @@ const products = [
         name: "Audio-Technica AT-LP120X",
         category: "TURNTABLE",
         description: "Direct-drive turntable with a classic design.",
-        price: 14000,
+        price: 30000,
         image: "https://content.rozetka.com.ua/goods/images/big/694080575.jpg",
         link: "",
         status: "wanted"
@@ -65,7 +65,7 @@ const products = [
         name: "Полична акустика",
         category: "SPEAKERS",
         description: "Пара колонок для якісного звучання.",
-        price: 6500,
+        price: 1000,
         image: "",
         link: "#",
         status: "wanted"
@@ -76,7 +76,7 @@ const products = [
         name: "Фонокоректор",
         category: "PHONO PREAMP",
         description: "Для підключення вінілового програвача до аудіосистеми.",
-        price: 3500,
+        price: 1000,
         image: "",
         link: "#",
         status: "wanted"
@@ -87,7 +87,7 @@ const products = [
         name: "Стереопідсилювач",
         category: "AMPLIFIER",
         description: "Для підключення та роботи акустики.",
-        price: 7000,
+        price: 1000,
         image: "",
         link: "#",
         status: "wanted"
@@ -99,9 +99,9 @@ const products = [
         name: "Sgt. Pepper’s Lonely Hearts Club Band",
         category: "THE BEATLES",
         description: "1967 · Один із найвідоміших альбомів гурту.",
-        price: 2000,
+        price: 2930,
         image: "https://upload.wikimedia.org/wikipedia/uk/6/67/Pepper%27s.jpg?utm_source=uk.wikipedia.org&utm_campaign=index&utm_content=original",
-        link: "https://musicmag.com.ua/",
+        link: "https://playvinyl.com.ua/products/the-beatles-sgt-pepper-s-lonely-hearts-club-band-anniversary-edition-lp?_pos=2&_sid=c4afa6e05&_ss=r",
         status: "wanted"
     },
     {
@@ -110,9 +110,9 @@ const products = [
         name: "Abbey Road",
         category: "THE BEATLES",
         description: "1969 · Один із найвідоміших альбомів The Beatles.",
-        price: 2000,
+        price: 3360,
         image: "https://upload.wikimedia.org/wikipedia/commons/a/a4/The_Beatles_Abbey_Road_album_cover.jpg?utm_source=ru.wikipedia.org&utm_campaign=index&utm_content=original",
-        link: "https://musicmag.com.ua/",
+        link: "https://playvinyl.com.ua/products/the-beatles-abbey-road-anniversary-lp?_pos=1&_sid=8d11c3418&_ss=r",
         status: "wanted"
     },
     {
@@ -121,9 +121,9 @@ const products = [
         name: "Greatest Hits",
         category: "Queen",
         description: "1981 · Збірка головних хітів гурту.",
-        price: 1900,
+        price: 3250,
         image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIxc6eCnF7e140m4dG7xABMiIb1Er_UZAqdAbVStX0pvIygwPN7cjsdFc&s=10",
-        link: "#",
+        link: "https://playvinyl.com.ua/products/queen-greatest-hits-2lp-1?_pos=2&_psq=Greatest+Hits&_psid=7b96cd963&_ss=e",
         status: "wanted"
     },
     {
@@ -132,9 +132,9 @@ const products = [
         name: "A Night at the Opera",
         category: "Queen",
         description: "1975 · Легендарний альбом Queen із поєднанням року та оперного звучання.",
-        price: 1900,
+        price: 2760,
         image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSH6qm0N2I3_vz8npS-hyko19l5A23482I94fgbV-UQvw&s=10",
-        link: "#",
+        link: "https://playvinyl.com.ua/products/queen-a-night-at-the-opera-lp?_pos=11&_sid=fdb3938ce&_ss=r",
         status: "wanted"
     },
     {
@@ -143,9 +143,9 @@ const products = [
         name: "The Dark Side of the Moon",
         category: "PINK FLOYD",
         description: "1973 · Легендарний альбом Pink Floyd.",
-        price: 2100,
+        price: 3420,
         image: "https://upload.wikimedia.org/wikipedia/uk/d/d3/Dark_Side_Pink_Floyd.jpg?utm_source=uk.wikipedia.org&utm_campaign=index&utm_content=original",
-        link: "#",
+        link: "https://playvinyl.com.ua/products/pink-floyd-the-dark-side-of-the-moon-50th-anniversary-lp?_pos=1&_sid=36ca8fb1c&_ss=r",
         status: "wanted"
     },
     {
@@ -154,9 +154,9 @@ const products = [
         name: "Rumours",
         category: "Fleetwood Mac",
         description: "1977 · «Dreams», «Go Your Own Way» та «The Chain».",
-        price: 1700,
+        price: 2800,
         image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrm3GVTx9ABKX0oa633DGNlVFjkfmiM3j-mhp_tX057w&s=10",
-        link: "#",
+        link: "https://playvinyl.com.ua/products/fleetwood-mac-rumours-lp?_pos=1&_psq=Rumours&_psid=afa39a88c&_ss=e",
         status: "wanted"
     },
     {
@@ -165,9 +165,9 @@ const products = [
         name: "A Matter of Time",
         category: "Laufey",
         description: "2025 · Фірмове звучання Laufey.",
-        price: 1800,
+        price: 3250,
         image: "https://upload.wikimedia.org/wikipedia/ru/2/2b/Laufey_-_A_Matter_of_Time.png?utm_source=ru.wikipedia.org&utm_campaign=index&utm_content=original",
-        link: "#",
+        link: "https://playvinyl.com.ua/products/laufey-a-matter-of-time-lp-7inch-timeless-blue",
         status: "wanted"
     },
     {
@@ -176,9 +176,9 @@ const products = [
         name: "OK Computer",
         category: "Radiohead",
         description: "1997 · Альтернативний рок з атмосферним звучанням.",
-        price: 1800,
+        price: 3420,
         image: "https://upload.wikimedia.org/wikipedia/ru/9/93/RadioheadOkComputer.jpg?utm_source=ru.wikipedia.org&utm_campaign=index&utm_content=original",
-        link: "#",
+        link: "https://playvinyl.com.ua/products/radiohead-ok-computer-2lp?_pos=1&_sid=314ae1708&_ss=r",
         status: "wanted"
     },
     {
@@ -187,9 +187,9 @@ const products = [
         name: "Californication",
         category: "Red Hot Chili Peppers",
         description: "1999 · Один із найуспішніших альбомів гурту з хітами «Californication», «Otherside» та «Scar Tissue».",
-        price: 1800,
+        price: 3480,
         image: "https://oberty.com.ua/cdn/shop/files/Red-Hot-Chili-Peppers-Californication-Vinyl.jpg?v=1786807349&width=3840",
-        link: "#",
+        link: "https://playvinyl.com.ua/products/red-hot-chili-peppers-californication-limited-edition-2lp-colored",
         status: "wanted"
     },
     {
@@ -198,22 +198,23 @@ const products = [
         name: "The Normal Album",
         category: "Will Wood",
         description: "2020 · Експериментальний рок з джазовими елементами, незвичними аранжуваннями та іронічними текстами.",
-        price: 1800,
+        price: 2119,
         image: "https://images.genius.com/3ed208bb7d04c6b72ecbab30181e52dc.1000x1000x1.png",
-        link: "#",
+        link: "https://www.muziker.ua/will-wood-the-normal-album-limited-edition-indie-exclusive-purple-splatter-coloured-lp?srsltid=AY6E960SE5w-mFPOr4YvkpQImY9eOrb1wrTjpJ9D4JkWGvfvJoCGVOUV",
         status: "wanted"
     },
     {
         id: 16,
         section: "records",
-        name: "Sweet Boy",
-        category: "Malcolm Todd",
-        description: "2024 · Інді-поп з елементами R&B і lo-fi.",
-        price: 1800,
-        image: "https://cdn-images.dzcdn.net/images/cover/bee99e8730b8fb1ad941bbe2607a5a99/0x1900-000000-80-0-0.jpg",
-        link: "#",
+        name: "AM",
+        category: "Arctic Monkeys",
+        description: "2013 · A fifth studio album that combines indie rock with elements of psychedelic rock, R&B and hip-hop.",
+        price: 3000,
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXPlSGNLRg7AQOevUyVSYV8VESH3chX5mHugi4upbp9w&s=10",
+        link: "https://playvinyl.com.ua/collections/vinilovi-plativki/products/arctic-monkeys-am-lp",
         status: "wanted"
     },
+
     {
         id: 17,
         section: "records",
@@ -231,9 +232,9 @@ const products = [
         name: "Pinkerton",
         category: "Weezer",
         description: "1996 · Другий студійний альбом гурту Weezer.",
-        price: 1800,
+        price: 2100,
         image: "https://upload.wikimedia.org/wikipedia/ru/0/09/WeezerPinkerton.jpg?utm_source=ru.wikipedia.org&utm_campaign=index&utm_content=original",
-        link: "#",
+        link: "https://playvinyl.com.ua/products/weezer-weezer-blue-album-lp?_pos=4&_sid=d4ee710fd&_ss=r",
         status: "wanted"
     },
     {
@@ -242,9 +243,9 @@ const products = [
         name: "The Visitors",
         category: "ABBA",
         description: "1981 · Восьмий студійний альбом гурту ABBA.",
-        price: 1800,
+        price: 3030,
         image: "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e0/9b/13/e09b134a-0de4-f95d-d751-cf10cea4f343/12UMGIM11986.rgb.jpg/592x592bb.webp",
-        link: "#",
+        link: "https://playvinyl.com.ua/products/abba-the-visitors-2lp?_pos=1&_psq=The+Visitors&_psid=a17d838e4&_ss=e",
         status: "wanted"
     },
 
@@ -254,7 +255,7 @@ const products = [
         name: "Щітка для чищення платівок",
         category: "CLEANING",
         description: "Для видалення пилу з вінілових платівок.",
-        price: 350,
+        price: 1,
         image: "https://img.kwcdn.com/product/open/6ffd241effcf411d9ac6711cc12de86f-goods.jpeg?imageView2/2/w/800/q/70/format/avif",
         link: "https://www.temu.com/goods.html?_bg_fs=1&goods_id=601100304427198&sku_id=17595563894487",
         status: "wanted"
@@ -265,7 +266,7 @@ const products = [
         name: "Щітка",
         category: "PROTECTION",
         description: "М’яка щітка для чищення вінілових платівок.",
-        price: 450,
+        price: 1,
         image: "https://img.kwcdn.com/product/fancy/1d562726-6828-4d5e-aaaf-81b044cade53.jpg?imageView2/2/w/800/q/70/format/avif",
         link: "https://www.temu.com/goods.html?_bg_fs=1&goods_id=601101744573627&sku_id=17601299619737",
         status: "wanted"
@@ -276,7 +277,7 @@ const products = [
         name: "Антистатичні конверти",
         category: "PROTECTION",
         description: "Конверти для зберігання платівок.",
-        price: 1500,
+        price: 1,
         image: "https://img.kwcdn.com/product/fancy/b7251a01-e499-4250-bbf9-df7dae33a642.jpg?imageView2/2/w/800/q/70/format/avif",
         link: "https://www.temu.com/goods.html?_bg_fs=1&goods_id=607147731584178&sku_id=116235639459908",
         status: "wanted"
@@ -287,7 +288,7 @@ const products = [
         name: "Спрей для чищення вінілових платівок",
         category: "PROTECTION",
         description: "Очищувач вінілових платівок.",
-        price: 1500,
+        price: 1,
         image: "https://img.kwcdn.com/product/fancy/d0793844-79be-4b41-8769-1f9f1caf96d0.jpg?imageView2/2/w/800/q/70/format/avif",
         link: "https://www.temu.com/goods.html?_bg_fs=1&goods_id=601099574447093&sku_id=17592444109981",
         status: "wanted"
