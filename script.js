@@ -57,7 +57,7 @@ const products = [
         price: 30000,
         image: "https://content.rozetka.com.ua/goods/images/big/694080575.jpg",
         link: "",
-        status: "wanted"
+        status: "purchased"
     },
     {
         id: 2,
@@ -258,7 +258,7 @@ const products = [
         price: 1,
         image: "https://img.kwcdn.com/product/open/6ffd241effcf411d9ac6711cc12de86f-goods.jpeg?imageView2/2/w/800/q/70/format/avif",
         link: "https://www.temu.com/goods.html?_bg_fs=1&goods_id=601100304427198&sku_id=17595563894487",
-        status: "wanted"
+        status: "purchased"
     },
     {
         id: 10,
@@ -269,7 +269,7 @@ const products = [
         price: 1,
         image: "https://img.kwcdn.com/product/fancy/1d562726-6828-4d5e-aaaf-81b044cade53.jpg?imageView2/2/w/800/q/70/format/avif",
         link: "https://www.temu.com/goods.html?_bg_fs=1&goods_id=601101744573627&sku_id=17601299619737",
-        status: "wanted"
+        status: "purchased"
     },
     {
         id: 11,
@@ -280,7 +280,7 @@ const products = [
         price: 1,
         image: "https://img.kwcdn.com/product/fancy/b7251a01-e499-4250-bbf9-df7dae33a642.jpg?imageView2/2/w/800/q/70/format/avif",
         link: "https://www.temu.com/goods.html?_bg_fs=1&goods_id=607147731584178&sku_id=116235639459908",
-        status: "wanted"
+        status: "purchased"
     },
     {
         id: 31,
@@ -291,7 +291,7 @@ const products = [
         price: 1,
         image: "https://img.kwcdn.com/product/fancy/d0793844-79be-4b41-8769-1f9f1caf96d0.jpg?imageView2/2/w/800/q/70/format/avif",
         link: "https://www.temu.com/goods.html?_bg_fs=1&goods_id=601099574447093&sku_id=17592444109981",
-        status: "wanted"
+        status: "purchased"
     }
 ];
 
