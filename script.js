@@ -115,6 +115,17 @@ const products = [
         link: "https://playvinyl.com.ua/products/the-beatles-abbey-road-anniversary-lp?_pos=1&_sid=8d11c3418&_ss=r",
         status: "wanted"
     },
+     {
+        id: 761,
+        section: "records",
+        name: "Guardians Of The Galaxy Vol. 3",
+        category: "...",
+        description: "2023  · Guardians Of The Galaxy Vol. 3: Awesome Mix Vol. 3.",
+        price: 3386,
+        image: "https://vinyl.com.ua/files/images/items/301/301999vdd1fa243.jpg",
+        link: "https://vinyl.com.ua/uk/vinyl/guardians-of-the-galaxy-vol-3-awesome-mix-vol-3-301999.html",
+        status: "wanted"
+    },
     {
         id: 6,
         section: "records",
@@ -248,6 +259,7 @@ const products = [
         link: "https://playvinyl.com.ua/products/abba-the-visitors-2lp?_pos=1&_psq=The+Visitors&_psid=a17d838e4&_ss=e",
         status: "wanted"
     },
+
 
     {
         id: 9,
