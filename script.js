@@ -92,7 +92,39 @@ const products = [
         link: "#",
         status: "wanted"
     },
-
+ {
+    id: 278,
+    section: "records",
+    name: "Love at First Sting",
+    category: "Scorpions",
+    description: "1984 · Один із найвідоміших альбомів гурту з хітами «Rock You Like a Hurricane» та «Still Loving You».",
+    price: 2059,
+    image:"https://townsquare.media/site/295/files/2015/03/Scorpions-Love-at-First-Sting.jpg?w=1200&h=0&zc=1&s=0&a=t&q=89",
+    link:"https://www.muziker.ua/scorpions-love-at-first-sting-reissue-special-edition-silver-coloured-180-g-lp",
+    status: "wanted"
+},
+{
+    id: 279,
+    section: "records",
+    name: "Rubber Soul",
+    category: "The Beatles",
+    description: "1965 · Альбом, у якому гурт відійшов від раннього попроку до більш експериментального звучання.",
+    price: 2264,
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRY4PZOcon9OhcLygHEGJcSPyVDqtVPkGAzpDJv1LrGSA&s=10",
+    link:"https://www.muziker.ua/the-beatles-rubber-soul-half-speed-mastering-reissue-limited-special-deluxe-edition-gatefold-180-g-2-lp",
+    status: "wanted"
+},
+{
+    id: 270,
+    section: "records",
+    name: "The Rise and Fall of Ziggy Stardust and the Spiders from Mars",
+    category: "David Bowie",
+    description: "1972 · Концептуальний рок-альбом про вигаданого рок-музиканта Зіггі Стардаста.",
+    price: 1802,
+    image:"https://upload.wikimedia.org/wikipedia/ru/5/55/Ziggy_Stardust_cover.jpg?utm_source=ru.wikipedia.org&utm_campaign=index&utm_content=original",
+    link:"https://www.muziker.ua/david-bowie-the-rise-and-fall-of-ziggy-stardust-and-the-spiders-from-mars-half-speed-reissue-50th-anniversary-edition-remastered-180-g-lp",
+    status: "wanted"
+},
     {
         id: 5,
         section: "records",
@@ -259,6 +291,7 @@ const products = [
         link: "https://playvinyl.com.ua/products/abba-the-visitors-2lp?_pos=1&_psq=The+Visitors&_psid=a17d838e4&_ss=e",
         status: "wanted"
     },
+   
 
 
     {
