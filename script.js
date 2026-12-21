@@ -134,7 +134,7 @@ const products = [
         price: 2930,
         image: "https://upload.wikimedia.org/wikipedia/uk/6/67/Pepper%27s.jpg?utm_source=uk.wikipedia.org&utm_campaign=index&utm_content=original",
         link: "https://playvinyl.com.ua/products/the-beatles-sgt-pepper-s-lonely-hearts-club-band-anniversary-edition-lp?_pos=2&_sid=c4afa6e05&_ss=r",
-        status: "wanted"
+        status: "PURCHASED"
     },
     {
         id: 22,
@@ -145,7 +145,7 @@ const products = [
         price: 3360,
         image: "https://upload.wikimedia.org/wikipedia/commons/a/a4/The_Beatles_Abbey_Road_album_cover.jpg?utm_source=ru.wikipedia.org&utm_campaign=index&utm_content=original",
         link: "https://playvinyl.com.ua/products/the-beatles-abbey-road-anniversary-lp?_pos=1&_sid=8d11c3418&_ss=r",
-        status: "wanted"
+        status: "PURCHASED"
     },
      {
         id: 761,
@@ -189,7 +189,7 @@ const products = [
         price: 3420,
         image: "https://upload.wikimedia.org/wikipedia/uk/d/d3/Dark_Side_Pink_Floyd.jpg?utm_source=uk.wikipedia.org&utm_campaign=index&utm_content=original",
         link: "https://playvinyl.com.ua/products/pink-floyd-the-dark-side-of-the-moon-50th-anniversary-lp?_pos=1&_sid=36ca8fb1c&_ss=r",
-        status: "wanted"
+        status: "PURCHASED"
     },
     {
         id: 8,
